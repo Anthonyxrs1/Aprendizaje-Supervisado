@@ -1,0 +1,2 @@
+libreiras utilizadas con el entrono virtual 
+pip install pandas numpy matplotlib seaborn scikit-learn tabulate
